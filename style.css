@@ -213,3 +213,10 @@ h1, h2, h3 { font-family: "Playfair Display", serif; line-height: 1.2; }
     background: rgba(255, 255, 255, 0.15);
   }
 }
+#profil {
+  background: linear-gradient(180deg, #dcebe0 0%, #c6dfcd 100%);
+}
+
+#profil .dua-kolom__teks p {
+  color: #2f4a3d;
+}
