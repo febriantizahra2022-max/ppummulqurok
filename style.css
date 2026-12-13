@@ -252,3 +252,50 @@ h1, h2, h3 { font-family: "Playfair Display", serif; line-height: 1.2; }
   font-size: 0.85rem;
   margin: 0 14px 16px;
 }
+  .pimpinan-baris {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: clamp(8px, 2.5vw, 32px);
+  margin-bottom: clamp(16px, 3vw, 32px);
+}
+
+.pimpinan {
+  flex: 0 1 260px;
+  min-width: 0;
+  text-align: center;
+}
+
+.pimpinan-baris--atas .pimpinan {
+  flex-basis: 300px;
+}
+
+.pimpinan img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+  border: 3px solid #c9a24d;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.pimpinan h3 {
+  font-size: clamp(0.62rem, 1.6vw, 0.98rem);
+  line-height: 1.3;
+  margin: 10px 2px 3px;
+}
+
+.pimpinan p {
+  color: #1f6b4e;
+  font-weight: 600;
+  font-size: clamp(0.58rem, 1.4vw, 0.85rem);
+  margin: 0;
+}
+
+/* foto tengah baris bawah sedikit naik */
+.pimpinan-baris:not(.pimpinan-baris--atas) .pimpinan:nth-child(2) {
+  margin-top: -18px;
+}
