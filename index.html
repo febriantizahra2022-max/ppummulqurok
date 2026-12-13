@@ -85,6 +85,48 @@
   </section>
 <!-- ===== PIMPINAN ===== -->
 <section class="bagian bagian--selang" id="pimpinan">
+  <style>
+  #pimpinan .pimpinan-baris {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: clamp(8px, 2.5vw, 32px) !important;
+    align-items: start !important;
+    max-width: 900px;
+    margin: 0 auto clamp(16px, 3vw, 32px) !important;
+  }
+  #pimpinan .pimpinan-baris--atas {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    max-width: 620px;
+  }
+  #pimpinan .pimpinan {
+    width: auto !important;
+    min-width: 0;
+    text-align: center;
+  }
+  #pimpinan .pimpinan img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    border: 3px solid #c9a24d;
+    border-radius: 14px;
+  }
+  #pimpinan .pimpinan h3 {
+    font-size: clamp(0.6rem, 2.6vw, 0.98rem);
+    line-height: 1.3;
+    margin: 8px 2px 2px;
+    text-align: center;
+  }
+  #pimpinan .pimpinan p {
+    font-size: clamp(0.56rem, 2.2vw, 0.85rem);
+    margin: 0;
+    text-align: center;
+  }
+  #pimpinan .pimpinan-baris:not(.pimpinan-baris--atas) .pimpinan:nth-child(2) {
+    margin-top: -14px;
+  }
+</style>
   <div class="wadah">
     <div class="bagian__kepala muncul">
       <span class="label">Pengasuh</span>
