@@ -214,46 +214,6 @@ h1, h2, h3 { font-family: "Playfair Display", serif; line-height: 1.2; }
   }
 .pimpinan-baris {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 28px;
-  margin-bottom: 28px;
-}
-
-.pimpinan {
-  width: 250px;
-  background: #fff;
-  border-radius: 20px;
-  overflow: hidden;
-  text-align: center;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.10);
-  border: 3px solid #c9a24d;
-}
-
-.pimpinan-baris--atas .pimpinan { width: 280px; }
-
-.pimpinan img {
-  width: 100%;
-  aspect-ratio: 3 / 4;
-  object-fit: cover;
-  object-position: top;
-  display: block;
-}
-
-.pimpinan h3 {
-  font-size: 0.98rem;
-  line-height: 1.35;
-  margin: 14px 14px 4px;
-}
-
-.pimpinan p {
-  color: #1f6b4e;
-  font-weight: 600;
-  font-size: 0.85rem;
-  margin: 0 14px 16px;
-}
-  .pimpinan-baris {
-  display: flex;
   flex-wrap: nowrap;
   justify-content: center;
   align-items: flex-start;
