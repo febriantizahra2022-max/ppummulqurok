@@ -259,3 +259,53 @@ h1, h2, h3 { font-family: "Playfair Display", serif; line-height: 1.2; }
 .pimpinan-baris:not(.pimpinan-baris--atas) .pimpinan:nth-child(2) {
   margin-top: -18px;
 }
+/* ===== PIMPINAN: susunan seperti kalender (menang atas aturan lama) ===== */
+#pimpinan .pimpinan-baris {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: clamp(8px, 2.5vw, 32px) !important;
+  align-items: start !important;
+  max-width: 900px;
+  margin: 0 auto clamp(16px, 3vw, 32px) !important;
+}
+
+#pimpinan .pimpinan-baris--atas {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  max-width: 620px;
+}
+
+#pimpinan .pimpinan {
+  width: auto !important;
+  min-width: 0;
+  flex: none !important;
+  background: none;
+  border: 0;
+  box-shadow: none;
+  border-radius: 0;
+  text-align: center;
+}
+
+#pimpinan .pimpinan img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+  border: 3px solid #c9a24d;
+  border-radius: 14px;
+}
+
+#pimpinan .pimpinan h3 {
+  font-size: clamp(0.6rem, 1.7vw, 0.98rem);
+  line-height: 1.3;
+  margin: 8px 2px 2px;
+}
+
+#pimpinan .pimpinan p {
+  font-size: clamp(0.56rem, 1.4vw, 0.85rem);
+  margin: 0;
+}
+
+#pimpinan .pimpinan-baris:not(.pimpinan-baris--atas) .pimpinan:nth-child(2) {
+  margin-top: -14px;
+}
