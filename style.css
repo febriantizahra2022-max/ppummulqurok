@@ -192,3 +192,24 @@ h1, h2, h3 { font-family: "Playfair Display", serif; line-height: 1.2; }
   height: 32px;
   object-fit: contain;
 }
+@media (min-width: 1000px) {
+  .merek { margin-right: 28px; }
+
+  .menu {
+    background: rgba(255, 255, 255, 0.10);
+    padding: 6px 10px;
+    border-radius: 999px;
+    gap: 4px;
+  }
+
+  .menu a {
+    font-size: 0.88rem;
+    white-space: nowrap;
+    padding: 8px 12px;
+    border-radius: 999px;
+  }
+
+  .menu a:not(.tombol):hover {
+    background: rgba(255, 255, 255, 0.15);
+  }
+}
